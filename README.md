@@ -10,9 +10,13 @@
 
 ### 🚀 About Me
 
-Builder. Researcher. Programmer.  
-I care about systems that have elegant designs and optimized functionality. I'm interested in AI/ML, backend systems, computer vision, game design, and many other topics revolving around computer science. However, I feel the main qualification to be a part of the tech world is your ability and commitment to adapt to such an ever-changing world. That's why I always love to explore even more concepts and topics to not only expand my knowledge, but also fall even more in love with coding!  
-Currently: CS + Applied Math @ Brown University. Fall TA for APMA 0260. Building fluency in AI engineering and cybersecurity through CodePath. Looking for a Software Engineering internship where knowledge and curiosity are valued equally, somewhere where I will grow tremendously as a programmer, but even more as a person...
+Brother. Son. Programmer... And Part-Time Cricketer:)
+
+Hey, I'm Ashrith. You probably know about my technical background, so I'm not going to bore you with that. However, I still wanted to show how I actually think and the kind of engineer I am.
+
+Curiosity is probably my strongest programming language. I love taking ideas from "this would be cool if..." to working software, whether that's AI agents, computer vision, or full-stack apps. I'm happiest around people who love asking "why?" almost as much as "what's next?", and I hope to be the teammate who's always excited to learn, build, and make the product just a little bit better. 
+
+I'm the kind of person who gets distracted by interesting problems. If I wonder whether something can be built better, I'll probably spend the weekend prototyping it. Lately that's meant building AI applications, experimenting with computer vision, and turning research ideas into tools people can actually use. I enjoy working with curious teammates, asking lots of questions, and learning fast. My goal is simple: build things that make people say, "Wait... that's actually really cool."
 
 🔭 &nbsp;I'm currently working on **Pinpoint, an AI-powered Chrome extension that transforms fashion inspiration into shoppable results. Select an outfit from Pinterest (or any webpage) to instantly discover visually similar clothing from multiple sources, compare prices, rank matches by similarity, and explore alternative styles, all in one place.**  
 🌱 &nbsp;I'm currently learning **Foundations of AI Engineering &amp; Cybersecurity.**  
